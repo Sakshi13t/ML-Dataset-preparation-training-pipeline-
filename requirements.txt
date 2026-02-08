@@ -1,0 +1,12 @@
+PyQt5
+pyqt5-tools
+opencv-python
+flask
+ultralytics
+mysql-connector
+pyautogui
+scikit-learn
+pyyaml
+qt-material
+cryptography
+pymysql
